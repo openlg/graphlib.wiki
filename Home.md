@@ -2,6 +2,8 @@ Graphlib is a Java library for creating and modifying directed and undirected gr
 
 # Table of Contents
 
+
+
 # Example
 
 This following code block shows a small example of how to use graphlib in Java:
@@ -60,7 +62,8 @@ System.out.println(g.nodeEdges("d"));
 
 You can add dependencies to your project through maven and gradle.
 
-## Add dependency into you pom.xml
+## Use Maven
+Add dependency into you pom.xml
 
 ```xml
 <!-- https://mvnrepository.com/artifact/io.github.openlg/graphlib -->
@@ -71,7 +74,8 @@ You can add dependencies to your project through maven and gradle.
 </dependency>
 ```
 
-## Add dependency into you build.gradle
+## Use Gradle
+Add dependency into you build.gradle.
 
 ```
 // https://mvnrepository.com/artifact/io.github.openlg/graphlib
