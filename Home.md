@@ -2,7 +2,12 @@ Graphlib is a Java library for creating and modifying directed and undirected gr
 
 # Table of Contents
 
-
+- [Table Of Contents](https://github.com/openlg/graphlib/wiki#table-of-contents)
+  - [Example](https://github.com/openlg/graphlib/wiki#example)
+  - [Usage](https://github.com/openlg/graphlib/wiki#usage)
+    - [Use Maven](https://github.com/openlg/graphlib/wiki#use-maven)
+    - [User Gradle](https://github.com/openlg/graphlib/wiki#use-gradle)
+  - [License](https://github.com/openlg/graphlib/wiki#license)
 
 # Example
 
