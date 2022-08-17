@@ -75,7 +75,7 @@ Add dependency into you pom.xml
 <dependency>
     <groupId>io.github.openlg</groupId>
     <artifactId>graphlib</artifactId>
-    <version>0.0.3</version>
+    <version>1.0.0</version>
 </dependency>
 ```
 
