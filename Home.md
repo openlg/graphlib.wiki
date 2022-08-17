@@ -84,7 +84,7 @@ Add dependency into you build.gradle.
 
 ```
 // https://mvnrepository.com/artifact/io.github.openlg/graphlib
-implementation 'io.github.openlg:graphlib:0.0.3'
+implementation 'io.github.openlg:graphlib:1.0.0'
 ```
 
 # License
